@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Urban Well-being Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Urban Well-being</h2>
+            </div>
+
+            <div class="panel">
+                <h3><i class="icon">🔍</i> รายละเอียดข้อมูล</h3>
+                <div id="info-box" class="info-placeholder">
+                    คลิกสัญลักษณ์บนแผนที่เพื่อดูการวิเคราะห์เชิงพื้นที่
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3><i class="icon">📍</i> สัญลักษณ์แผนที่</h3>
+                <ul class="legend-list">
+                    <li><span class="symbol transport"></span> ระบบขนส่ง (BTS/MRT)</li>
+                    <li><span class="symbol food"></span> แหล่งอาหาร/ตลาด</li>
+                    <li><span class="symbol flood"></span> พื้นที่เสี่ยงน้ำท่วม</li>
+                    <li><span class="symbol shelter"></span> จุดรวมพลปลอดภัย</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main id="map"></main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

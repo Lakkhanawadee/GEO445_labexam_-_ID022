@@ -1,0 +1,54 @@
+* { box-sizing: border-box; font-family: 'Kanit', sans-serif; }
+body, html { margin: 0; padding: 0; height: 100%; background: #1a1a1a; }
+
+.container { display: flex; height: 100vh; width: 100%; }
+
+/* Sidebar Design */
+.sidebar {
+    width: 350px;
+    background: #24292e;
+    color: #e1e4e8;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.5);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.logo h2 { margin: 0 0 20px 0; color: #58a6ff; font-weight: 600; }
+
+.panel {
+    background: #161b22;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #30363d;
+}
+
+.info-placeholder { color: #8b949e; font-size: 0.9em; line-height: 1.6; }
+
+/* Legend */
+.legend-list { list-style: none; padding: 0; margin: 10px 0; }
+.legend-list li { margin: 10px 0; font-size: 0.9em; display: flex; align-items: center; }
+.symbol { width: 14px; height: 14px; border-radius: 50%; margin-right: 12px; border: 2px solid #fff; }
+.transport { background: #58a6ff; }
+.food { background: #3fb950; }
+.flood { background: #f85149; border-radius: 2px; }
+.shelter { background: #d29922; }
+
+#map { flex: 1; height: 100%; background: #0d1117; }
+
+/* Layer Control UI */
+.leaflet-control-layers {
+    background: #161b22 !important;
+    color: #e1e4e8 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 8px !important;
+    font-family: 'Kanit', sans-serif !important;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
